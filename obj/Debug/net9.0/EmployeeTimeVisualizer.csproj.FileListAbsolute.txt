@@ -1,0 +1,4 @@
+C:\Users\vyshn\EmployeeTimeVisualizer\obj\Debug\net9.0\EmployeeTimeVisualizer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\vyshn\EmployeeTimeVisualizer\obj\Debug\net9.0\EmployeeTimeVisualizer.AssemblyInfoInputs.cache
+C:\Users\vyshn\EmployeeTimeVisualizer\obj\Debug\net9.0\EmployeeTimeVisualizer.AssemblyInfo.cs
+C:\Users\vyshn\EmployeeTimeVisualizer\obj\Debug\net9.0\EmployeeTimeVisualizer.csproj.CoreCompileInputs.cache

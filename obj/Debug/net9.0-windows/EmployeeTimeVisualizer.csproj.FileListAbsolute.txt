@@ -1,0 +1,17 @@
+C:\Users\vyshn\EmployeeTimeVisualizer\obj\Debug\net9.0-windows\EmployeeTimeVisualizer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\vyshn\EmployeeTimeVisualizer\obj\Debug\net9.0-windows\EmployeeTimeVisualizer.AssemblyInfoInputs.cache
+C:\Users\vyshn\EmployeeTimeVisualizer\obj\Debug\net9.0-windows\EmployeeTimeVisualizer.AssemblyInfo.cs
+C:\Users\vyshn\EmployeeTimeVisualizer\obj\Debug\net9.0-windows\EmployeeTimeVisualizer.csproj.CoreCompileInputs.cache
+C:\Users\vyshn\EmployeeTimeVisualizer\obj\Debug\net9.0-windows\EmployeeTimeVisualizer.csproj.AssemblyReference.cache
+C:\Users\vyshn\EmployeeTimeVisualizer\bin\Debug\net9.0-windows\EmployeeTimeVisualizer.exe
+C:\Users\vyshn\EmployeeTimeVisualizer\bin\Debug\net9.0-windows\EmployeeTimeVisualizer.deps.json
+C:\Users\vyshn\EmployeeTimeVisualizer\bin\Debug\net9.0-windows\EmployeeTimeVisualizer.runtimeconfig.json
+C:\Users\vyshn\EmployeeTimeVisualizer\bin\Debug\net9.0-windows\EmployeeTimeVisualizer.dll
+C:\Users\vyshn\EmployeeTimeVisualizer\bin\Debug\net9.0-windows\EmployeeTimeVisualizer.pdb
+C:\Users\vyshn\EmployeeTimeVisualizer\bin\Debug\net9.0-windows\ScottPlot.dll
+C:\Users\vyshn\EmployeeTimeVisualizer\obj\Debug\net9.0-windows\Employee.47EBB324.Up2Date
+C:\Users\vyshn\EmployeeTimeVisualizer\obj\Debug\net9.0-windows\EmployeeTimeVisualizer.dll
+C:\Users\vyshn\EmployeeTimeVisualizer\obj\Debug\net9.0-windows\refint\EmployeeTimeVisualizer.dll
+C:\Users\vyshn\EmployeeTimeVisualizer\obj\Debug\net9.0-windows\EmployeeTimeVisualizer.pdb
+C:\Users\vyshn\EmployeeTimeVisualizer\obj\Debug\net9.0-windows\EmployeeTimeVisualizer.genruntimeconfig.cache
+C:\Users\vyshn\EmployeeTimeVisualizer\obj\Debug\net9.0-windows\ref\EmployeeTimeVisualizer.dll
